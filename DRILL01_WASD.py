@@ -21,7 +21,7 @@ def moveRight():
     turtle.forward(50)
 
 def endTurtle():
-    turtle.bye()
+    turtle.reset()
 
 turtle.shape('turtle')
 turtle.onkey(moveUp, 'w')
